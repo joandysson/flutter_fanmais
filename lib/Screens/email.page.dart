@@ -159,7 +159,7 @@ class _EmailPageState extends State<EmailPage> {
                                             borderRadius: BorderRadius.circular(50),
                                         ),
                                         child: SizedBox.expand(
-                                            child: FlatButton(
+                                            child: TextButton(
                                                 child: Text(
                                                     'Enviar',
                                                     style: TextStyle(

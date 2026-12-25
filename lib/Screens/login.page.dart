@@ -122,7 +122,7 @@ class _LoginPageState extends State<LoginPage> {
                 borderRadius: BorderRadius.circular(50),
               ),
               child: SizedBox.expand(
-                child: FlatButton(
+                child: TextButton(
                   child: Text(
                     'Fazer Login',
                     style: TextStyle(

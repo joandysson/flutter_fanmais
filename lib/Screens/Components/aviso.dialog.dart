@@ -79,7 +79,7 @@ class CustomDialog extends StatelessWidget {
                       borderRadius: BorderRadius.circular(50),
                     ),
                     child: SizedBox.expand(
-                      child: FlatButton(
+                      child: TextButton(
                         child: Text(
                           buttonText,
                           style: TextStyle(
